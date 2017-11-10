@@ -41,13 +41,13 @@ The advancements in technology increased the usage of multimedia in the last cou
 
 ## 6 References
 
-1.Y. Wang, S.F. Chang, A. C. Loui, ”Subjective Preference of Spatio- Temporal Rate in Video Adaptation Using Multi-Dimensional Scalable Coding,” Proceedings of IEEE International Conference on Multimedia and Expo, Taipei, Taiwan, June 2004.
-2.Thounaojam, D., Trivedi, A., Manglem, K. and Roy, S. (2014). In: Intelligent Computing, Networking, and Informatics, Advances in Intelligent Systems and Computing. [online] Available at:https://www.researchgate.net/publication/283532444_A_Survey_on_Video _Segmentation [Accessed 3 Nov. 2017]. 
-3.Huifang Sun, Yun Q. Shi, Image and Video Compression for Multimedia Engineering Fundamentals, Algorithms, and Standards. CRC Press, 2nd Edition ed., Vol. ;.2007
-4.Public MPEG documents, http : //www.chiariglione.org/mpeg/workingdocuments.ht
-5.”Video coding for low bit rate communication”, International Telecommunication
-6.Union-Telecommunication (ITU-T), Geneva, Switzerland, Recommendation H.263, 1998
-7.X. Wei, Y. Sun, Y. Zhang. I. Ahmad, "Video Transcoding: An Overview of Various Techniques and Research Issues," IEEE TRANSACTIONS ON MULTIMEDIA, vol. 7, no. 5, pp. 793-804, 200
-8.Mehmet Tolun, Roya Choupani, and Stephan Wong "Video Coding and Transcoding: A
-9.Review". Retrieved November , 2017 Available: http://www.ce.ewi.tudelft.nl/choupani/
-10.J. Lee and B. W. Dickinson, ”Temporally adaptive motion interpolation exploiting tem-poral masking in visual perception”, IEEE Transactions on Image Processing, vol. 3, pp.513-526, September 1994
+<br>1.Y. Wang, S.F. Chang, A. C. Loui, ”Subjective Preference of Spatio- Temporal Rate in Video Adaptation Using Multi-Dimensional Scalable Coding,” Proceedings of IEEE International Conference on Multimedia and Expo, Taipei, Taiwan, June 2004.
+<br> 2.Thounaojam, D., Trivedi, A., Manglem, K. and Roy, S. (2014). In: Intelligent Computing, Networking, and Informatics, Advances in Intelligent Systems and Computing. [online] Available at:https://www.researchgate.net/publication/283532444_A_Survey_on_Video _Segmentation [Accessed 3 Nov. 2017]. 
+<br> 3.Huifang Sun, Yun Q. Shi, Image and Video Compression for Multimedia Engineering Fundamentals, Algorithms, and Standards. CRC Press, 2nd Edition ed., Vol. ;.2007
+<br> 4.Public MPEG documents, http : //www.chiariglione.org/mpeg/workingdocuments.ht
+<br> 5.”Video coding for low bit rate communication”, International Telecommunication
+<br> 6.Union-Telecommunication (ITU-T), Geneva, Switzerland, Recommendation H.263, 1998
+<br> 7.X. Wei, Y. Sun, Y. Zhang. I. Ahmad, "Video Transcoding: An Overview of Various Techniques and Research Issues," IEEE TRANSACTIONS ON MULTIMEDIA, vol. 7, no. 5, pp. 793-804, 200
+<br> 8.Mehmet Tolun, Roya Choupani, and Stephan Wong "Video Coding and Transcoding: A
+<br> 9.Review". Retrieved November , 2017 Available: http://www.ce.ewi.tudelft.nl/choupani/
+<br> 10.J. Lee and B. W. Dickinson, ”Temporally adaptive motion interpolation exploiting tem-poral masking in visual perception”, IEEE Transactions on Image Processing, vol. 3, pp.513-526, September 1994 
