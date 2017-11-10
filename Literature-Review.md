@@ -1,6 +1,6 @@
-Content-Based Video Segmentation Literature Review
-Berk Can ÖZÜTEMİZ, Ece NALÇACI , Veli Engin Öztürk
-Department of Computer Engineering, Çankaya University, Turkey berkcanozutemiz@gmail.com,eceenalcaci@yahoo.com,engnoztrkk@gmail.com
+# Content-Based Video Segmentation Literature Review
+<br>Berk Can ÖZÜTEMİZ, Ece NALÇACI , Veli Engin Öztürk</br>
+<br>Department of Computer Engineering, Çankaya University,Turkey</br> <br>berkcanozutemiz@gmail.com,eceenalcaci@yahoo.com,engnoztrkk@gmail.com</br>
 
 ## Abstract
 A video is a sequence of images named frames. The frames are shot in a very short time interval from each other. Therefore, the consecutive frames are very similar in content. However, with changes in scene, story, etc. the frame contents may change very quickly. For instance, a video may start with an indoor scene, and then it may switch to some outdoor scene. Our project aims to divide a video into segments (shots) wherein the scene or camera position does not change significantly and our project will consider both visual and semantic contents of the frames. The first step in video indexing is video segmentation into shots where each shot is manually or automatically labeled. These labels are later used for retrieving the videos or video segments which are looked for in a query. This literature review provides information about data redundancy in image and video files that makes compression feasible. Moreover we review current coding standards. Multimedia Computing gained traction over the last two decades which makes it fairly new. While we mention that Multimedia Computing is new, it is highly complex because it investigates human visual system, networks and devices at the same time. Our challenge is to learn current coding standards, dealing with major changes which do not necessarily correspond to the end of a video segment while minor changes in the frames can be handled easily.
