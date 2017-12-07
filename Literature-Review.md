@@ -30,8 +30,76 @@ Until here, we mentioned redundancy types being used to compress data based on c
 
 The fast growth of multimedia usage is increasing the need of better compression algorithms moreover the compressed data needs to be adaptable to different networks and devices. Below you can find the list of organizations and current standards [3] for video coding. JPEG is used for only still images, but it is still possible to compress a video by only removing intra frame redundancy. It is not effective, but it is useful for some applications. The international standards organization (ISO) and the international telecommunications union (ITU) have developed a series of standards that have shaped the development of the media industry. Popular ISO coding standards include MPEG- 1, MPEG-2 and MPEG-4. ITU-T has published the H.26x line of coding standards including H.261, H.262, H.263 and H.263+. We aim to use H.264 standard in our project.
 
-![](https://i.hizliresim.com/Qpnr3G.jpg)
-<br>_Figure 1 Video / Image Coding Standards_
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+</head>
+
+<body>
+
+<table border="1">
+<caption>Video/Image Coding Standard</caption>
+<tr>
+    <th align="left"  >Name</th>
+    <th align="center"  width="100">Year</th>
+    <th align="center">Major Features</th>
+</tr>
+ 
+<tr>
+    <td>JPEG</td>
+    <td>1992</td>
+    <td>For still image coding, DCT based</td>
+</tr>
+ 
+<tr>
+    <td>JPEG2000</td>
+    <td>2000</td>
+    <td>For still image coding, DWT based</td>
+</tr>
+ 
+<tr>
+    <td>H.261</td>
+    <td>1990</td>
+    <td>For videoconferencing, 64 kbits/s-1.92 Mbits/s</td>
+</tr>
+ 
+<tr>
+    <td>MPEG-1</td>
+    <td>1991</td>
+    <td>For CD-ROM, 1.5 Mbits/s</td>
+</tr>
+<tr>
+<td>MPEG-2<br> (H.262)</td>
+	<td>1994</td>
+	<td >For DTV/DVD, 2-15 Mbits/s; for ATSC HDTV, 19.2 Mbits/s;<br> most extensively used</br></td>
+</tr>
+<tr>
+<td>H.263</td>	<td>1995</td>	<td>For very low bit rate coding, below 64 kbits/s</td>
+</tr>
+<tr>
+<td>MPEG-4 Part 2</td>	<td>1999	</td><td>For multimedia, content based coding, its simple profile and<br> advanced simple profile is applied to mobile video and streaming</td>
+</tr>
+<tr>
+<td>H264/AVC <br>(MPEG-4 Part 10) </td><td>	2005</td><td>	For many applications with significant improved<br> coding performance over MPEG-2 and MPEG-4 Part 2</td>
+</tr>
+<tr>
+<td>VC-1</td>	<td>2005	</td><td>For many applications, coding performance close to H.264</td>
+</tr>
+<tr>
+<td>RealVideo</td>	<td>1997	</td><td>For many applications, coding performance similar to <br>MPEG-4 Part 2</td>
+</tr>
+<tr>
+<td>MPEG-7	</td><td>2000	</td><td>Content description and indexing</td>
+</tr>
+<tr>
+<td>MPEG-21</td>	<td>2002	</td><td>Multimedia framework</td>
+</tr>
+</table>
+
+</body>
+</html>
+
+<br>_Table 1 Video / Image Coding Standards_
 
 ### 5.1 MPEG Standarts
 
@@ -45,17 +113,17 @@ The video coding standards (H.261, H.263. H.26+) that was proposed by ITU have b
 
 Multimedia information systems generate and use large collections of video data. In order to provide these needs, appropriate index, search, browse and retrieve relevant material is necessary. Several content based retrieval systems for organizing and managing video databases have been proposed [25]. 
 
-![](https://i.hizliresim.com/LO6Vlo.jpg)
-<br>_Figure 2. Content-based retrieval of video databases_
+![](https://i.hizliresim.com/a1bV8B.png)
+<br>_Figure 1. Content-based retrieval of video databases_
 
-As shown in figure 2, in order to represent digital video sequences in automatic annotations, temporal video segmentation is used. Temporal video segmentation aims to divide the video stream into a set of meaningful and manageable segments called shots that are used for indexing. Each shot is represented by selecting key frames and indexed by extracting spatial and temporal features. The retrieval is based on the similarity between the feature vector and already stored video features. According to Koprinska and Carrato [26], a shot is defined as an unbroken sequence of frames taken from one camera. Shot transitions can be abrupt or gradual. Abrupt transitions, which are often called cuts occur in a single frame when stopping and restarting the camera. Gradual transitions are the combination between cinematic effects that are applied to abrupt transitions artificially. A fade out is means there is a slow decrease in brightness resulting in a black frame. A fade in is a gradual increase in intensity from a black image. Dissolves indicate that the first shot is getting dimmer and second shot is getting brighter. Gradual transitions are more difficult to detect than cut because they have to be distinguished from camera operations. Also the movement of the objects can cause false positives. 
+As shown in figure 1, in order to represent digital video sequences in automatic annotations, temporal video segmentation is used. Temporal video segmentation aims to divide the video stream into a set of meaningful and manageable segments called shots that are used for indexing. Each shot is represented by selecting key frames and indexed by extracting spatial and temporal features. The retrieval is based on the similarity between the feature vector and already stored video features. According to Koprinska and Carrato [26], a shot is defined as an unbroken sequence of frames taken from one camera. Shot transitions can be abrupt or gradual. Abrupt transitions, which are often called cuts occur in a single frame when stopping and restarting the camera. Gradual transitions are the combination between cinematic effects that are applied to abrupt transitions artificially. A fade out is means there is a slow decrease in brightness resulting in a black frame. A fade in is a gradual increase in intensity from a black image. Dissolves indicate that the first shot is getting dimmer and second shot is getting brighter. Gradual transitions are more difficult to detect than cut because they have to be distinguished from camera operations. Also the movement of the objects can cause false positives. 
 
 Ananger and Little [27] presented a survey in video indexing, including some techniques for temporal video segmentation mainly in uncompressed domain. Idris and Panchanathan [28] surveyed methods for content-based indexing in image and video databases focusing on feature extraction. A review of video parsing is presented but it mainly includes methods that operate on uncompressed domain and detect cuts. Early work focus on cut detection, while more recent techniques deal with the harder problem which is gradual transitions detection. Nowadays video is stored in compressed format and methods that can operate directly on the encoded stream are necessary. Working in the compressed domain helps to perform removes the need to perform decoding and encoding, reduce the computational complexity, saves decompression time, makes operations faster due to the lower data rate and the encoded video stream already contains motion vectors and block averages that are suitable for temporal video segmentation. 
 
 ![](https://i.hizliresim.com/LO6V80.jpg)
-<br>_Figure 3 Six groups of approaches for temporal video segmentation in compressed domain based on the information used_
+<br>_Figure 2 Six groups of approaches for temporal video segmentation in compressed domain based on the information used_
 
-As shown in figure 3, several algorithms for temporal video segmentation in the compressed domain have been reported. This algorithms can be divided into six groups; segmentation based on DCT, DC terms, macroblock (MB) coding mode and motion vectors (MV), DCT coefficients, MB coding mode and MVs and MB coding mode and bit rate information.
+As shown in figure 2, several algorithms for temporal video segmentation in the compressed domain have been reported. This algorithms can be divided into six groups; segmentation based on DCT, DC terms, macroblock (MB) coding mode and motion vectors (MV), DCT coefficients, MB coding mode and MVs and MB coding mode and bit rate information.
 
 ### 6.1 Temporal Video Segmentation Based on DCT coefficients
 
