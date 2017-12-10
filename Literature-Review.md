@@ -29,7 +29,7 @@ Until here, we mentioned redundancy types being used to compress data based on c
 ## 5 Current Status of Video Coding Standards
 
 The fast growth of multimedia usage is increasing the need of better compression algorithms moreover the compressed data needs to be adaptable to different networks and devices. Below you can find the list of organizations and current standards [3] for video coding. JPEG is used for only still images, but it is still possible to compress a video by only removing intra frame redundancy. It is not effective, but it is useful for some applications. The international standards organization (ISO) and the international telecommunications union (ITU) have developed a series of standards that have shaped the development of the media industry. Popular ISO coding standards include MPEG- 1, MPEG-2 and MPEG-4. ITU-T has published the H.26x line of coding standards including H.261, H.262, H.263 and H.263+. We aim to use H.264 standard in our project.
-
+<br>_Table 1. Video/Image Coding Standards_
 <html>
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
@@ -99,8 +99,6 @@ The fast growth of multimedia usage is increasing the need of better compression
 </body>
 </html>
 
-<br>_Table 1 Video / Image Coding Standards_
-
 ### 5.1 MPEG Standarts
 
 Motion Picture Experts Group (MPEG) is the most commonly used standard for video coding. MPEG defines three frame types; I Frame, B Frame and P Frame. The first frame is treated as a still image and this frame is called I frame. I frames are encoded independently. I frame is the reference frame for the first P frame. In B frames, each block is compared to its previous and next frames because the interval time is short. B frames give smaller coefficients than P frames because B frames takes one difference into consideration. B frames are not used as reference frames. In P frames, the frame is split into macro blocks. The pixel colors are converted into YCbCr. Macro blocks are down sampled. For each block after down sampling, the most similar region in the previous frame is found. The difference of the block with the most similar region is computed and DCT transformed. The DCT coefficients are quantized, and entropy is encoded. P frame’s first previous frame is I frame which is independently compressed. Frames of a video are grouped as one. I frame is followed by some P or B frames. The sequence can change according to the compression. This is called a Group Of Pictures. The MPEG standards has different parts, which have different properties: MPEG-1, MPEG-2, MPEG-3 and MPEG-4. MPEG-1 is optimized for coding of video and for digital storage media. MPEG-1 video compression is built on the same technique that is used in JPEG, it also contains schemes for well-organized coding of a video sequence. With MPEG-4, video compression can support lower bandwidth consuming applications. MPEG-4 initiative is addressing generic, integrated video communication. The difference of MPEG-2 from MPEG-4 does not associate to video coding or surveillance applications. Encoding is implied with key frames via JPEG algorithm and the motion changes between these key frames. Compression ratios above 100:1 are common. MPEG-3 was fused into MPEG-2 and it no longer exists. The fundamental method is to predict motion from frame to frame in the temporal direction, and then to use discrete cosine transforms to categorize the redundancy.
@@ -120,10 +118,73 @@ As shown in figure 1, in order to represent digital video sequences in automatic
 
 Ananger and Little [27] presented a survey in video indexing, including some techniques for temporal video segmentation mainly in uncompressed domain. Idris and Panchanathan [28] surveyed methods for content-based indexing in image and video databases focusing on feature extraction. A review of video parsing is presented but it mainly includes methods that operate on uncompressed domain and detect cuts. Early work focus on cut detection, while more recent techniques deal with the harder problem which is gradual transitions detection. Nowadays video is stored in compressed format and methods that can operate directly on the encoded stream are necessary. Working in the compressed domain helps to perform removes the need to perform decoding and encoding, reduce the computational complexity, saves decompression time, makes operations faster due to the lower data rate and the encoded video stream already contains motion vectors and block averages that are suitable for temporal video segmentation. 
 
-![](https://i.hizliresim.com/LO6V80.jpg)
-<br>_Figure 2 Six groups of approaches for temporal video segmentation in compressed domain based on the information used_
+<br>_Table 2. Six groups of approaches for temporal video segmentation in compressed domain based on the information used_
 
-As shown in figure 2, several algorithms for temporal video segmentation in the compressed domain have been reported. This algorithms can be divided into six groups; segmentation based on DCT, DC terms, macroblock (MB) coding mode and motion vectors (MV), DCT coefficients, MB coding mode and MVs and MB coding mode and bit rate information.
+<table border="1">
+<caption>Group</caption>
+<tr>
+<th align="left"> Information Used </th>
+<th align="center"  width="100"> [29] </th>
+<th align="center"  width="100"> [30] </th>
+<th align="center"  width="100"> [31] </th>
+<th align="center"  width="100"> [32] </th>
+<th align="center"  width="100"> [33] </th>
+<th align="center"  width="100"> [34] </th>
+</tr>
+ 
+<tr>
+    <td>DCT coefficients</td>
+    <td align="center">&#x2714</td>
+    <td></td>
+    <td></td>
+    <td align="center">&#x2714</td>
+    <td></td>
+    <td></td>
+
+</tr>
+ 
+<tr>
+    <td>DC terms </td>
+    <td></td>
+    <td align="center">&#x2714</td>
+    <td align="center">&#x2714</td>
+    <td></td>
+    <td></td>
+    <td></td>
+</tr>
+ 
+<tr>
+  <td>MB coding mode </td>
+    <td></td>
+    <td></td>
+    <td align="center">&#x2714</td>
+    <td align="center">&#x2714</td>
+    <td align="center">&#x2714</td>
+    <td align="center">&#x2714</td>
+</tr>
+ 
+<tr>
+<td> MVs</td>
+    <td> </td>
+    <td> </td>
+<td align="center">&#x2714</td>
+<td align="center">&#x2714</td>
+<td align="center">&#x2714</td>
+    <td></td>
+</tr>
+<tr>
+<td>Bit-rate </td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+<td align="center">&#x2714</td>
+</tr>
+</table>
+
+
+As shown in table 2, several algorithms for temporal video segmentation in the compressed domain have been reported. This algorithms can be divided into six groups; segmentation based on DCT, DC terms, macroblock (MB) coding mode and motion vectors (MV), DCT coefficients, MB coding mode and MVs and MB coding mode and bit rate information.
 
 ### 6.1 Temporal Video Segmentation Based on DCT coefficients
 
