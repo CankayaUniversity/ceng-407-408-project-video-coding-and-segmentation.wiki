@@ -10,7 +10,7 @@ Information about Content Based Video Segmentation can be found in this Wiki pag
 
 * Literature Review
 * Software Requirement Specification Document
-* [Website]
+* [Website](https://contentbasedvideosegmentation.wordpress.com/)
 * Software Design Document
 
 **Advisor**
