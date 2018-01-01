@@ -1,23 +1,23 @@
 ## Table of Contents
-<a href>1. INTRODUCTION
-<br><a href>1.1 Purpose
-<br><a href>1.2 Scope
-<br><a href>1.3 Glossary
-<br><a href>1.4 Overview of Document
-<br><a href>1.5 Motivation	
-<br><a href>2. ARCHITECTURE DESIGN
-<br><a href>2.1 Content Based Video Segmentation Design Approach	
-<br><a href>2.2 Architecture Design of Simulation	
-<br><a href>2.3 Activity Diagram	
-<br><a href>3. USE CASE REALIZATIONS	
-<br><a href>3.1 Brief Description of Figure 2	
-<br><a href>3.1.1 Upload Video	
-<br><a href>3.1.2 Choose Time Interval	
-<br><a href>3.1.3 Segment Video
-<br><a href>3.1.4 Test Results
-<br><a href>3.1.5 List Data Set	
-<br><a href>4. USER INTERFACE DESIGN	
-<br><a href>5. REFERENCES	
+<a href="#1-introduction">1. INTRODUCTION
+<br><a href="#11-purpose">1.1 Purpose
+<br><a href="#12-scope">1.2 Scope
+<br><a href="#13-glossary">1.3 Glossary
+<br><a href="#14-overview-of-document">1.4 Overview of Document
+<br><a href="#15-motivation">1.5 Motivation	
+<br><a href="#2-architecture-design">2. ARCHITECTURE DESIGN
+<br><a href="#21-content-based-video-segmentation-design-approach">2.1 Content Based Video Segmentation Design Approach	
+<br><a href="#22-architecture-design-of-simulation">2.2 Architecture Design of Simulation	
+<br><a href="#23-activity-diagram">2.3 Activity Diagram	
+<br><a href="#3-use-case-realizations">3. USE CASE REALIZATIONS	
+<br><a href="#31-brief-description-of-figure-2">3.1 Brief Description of Figure 2	
+<br><a href="#311-upload-video">3.1.1 Upload Video	
+<br><a href="#312-choose-time-interval">3.1.2 Choose Time Interval	
+<br><a href="#313-segment-video">3.1.3 Segment Video
+<br><a href="#314-test-results">3.1.4 Test Results
+<br><a href="#315-list-data-set">3.1.5 List Data Set	
+<br><a href="#4-user-interface-design">4. USER INTERFACE DESIGN	
+<br><a href="#5-references">5. REFERENCES	
 
 ## List of Figures
 Figure 1 Activity Diagram of Content Based Video Segmentation 
@@ -27,8 +27,8 @@ Figure 1 Activity Diagram of Content Based Video Segmentation
 <br>Figure 5: Choosing time interval
 <br>Figure 6: Segmented shots 
 <br>Figure 7: Test results
-# 1.	INTRODUCTION
-## 1.1	Purpose
+# 1. INTRODUCTION
+## 1.1 Purpose
 
 The purpose of this Software Design Document is providing the details of project titled as “Content Based Video Segmentation”.
 
@@ -45,7 +45,7 @@ Coding part of the project is will be written with C language. C has ready acces
 
 End user shall navigate through graphical user interface. End user shall upload a video, choose time interval and the video will be content based segmented during the time interval which end user specified.   Motion estimation and motion compensation will be performed. Cut scene detection will be performed. If the difference between consecutive frames are more than the rest of the frames, shots will be segmented.  The user shall test result with other segmentation methods and shall list data to check accuracy of the results. Temporal video segmentation will be performed based on DCT coefficients, based on DC terms, based on DC terms and MB coding mode, based on DCT coefficients, MB Coding Mode and MVs, based on MB coding mode and MVs, MB coding mode and bit rate information H.264 will be used as the video  codec. H.264 is preferred because H.264 brought flexibility to the application, efficiency to coding and robustness to changes [4].
 
-## 1.3	Glossary
+## 1.3 Glossary
 
 Term	Definition
 Block Diagram	The type of schema which the components in the system are displayed in blocks.
@@ -98,15 +98,15 @@ Section 2 is the Architectural Design which describes the project development ph
 
 Section 3 is Use Case Realization. In this section, a block diagram of the system, which is designed according to use cases in SRS document, is displayed and explained.
 
-## 1.5	Motivation
+## 1.5 Motivation
 
 We are a group of senior students in computer engineering department who are interested in multimedia computing. As a group, we have taken the course of introduction to multimedia computing for a better understanding in multimedia field. We aimed to use the knowledge we obtained from the introduction to multimedia computing in this project. We have chosen MATLAB productive software environment which all of the members of the group are already familiar to develop our project because many mathematical instruments are needed for our project and we want to see the first results very fast. 
-# 2.	ARCHITECTURE DESIGN
+# 2. ARCHITECTURE DESIGN
 
-## 2.1	Content Based Video Segmentation Design Approach
+## 2.1 Content Based Video Segmentation Design Approach
 For developing the project, we have planned to use Scrum which is an agile software development methodology. Agile development methodology minimizes the risk by developing software in short time boxes called iterations. The scope of the next release can be quickly determined in agile development methodology. Scrum is time boxed and each time box, which is called a sprint, has a fixed length and the length of every sprint should be equal to each other. Sprints can last one to two weeks. At the end of each sprint, stakeholders and team members meet to plan next steps. Scrum teams should try to become a feature team, able to produce a workable product to deliver to customer after each sprint [5]. Scrum allows more transparency because project is visible. The accountability of the team is increased. It is easy to accommodate changes and cost savings are increased. In Scrum development methodology, there are specific roles such as product owner, scrum master and a scrum team. Product owner focuses on requirements and prioritize all the work. Scrum master helps the team to make their possible work. Scrum master doesn’t have authority over the team but can organize meetings. Scrum team consists of developers who complete the set of work together. Scrum team has daily stand up meetings to share work intel which takes about 10 to 15 minutes. By taking into consideration of these facts, Scrum is the most suitable methodology for the project.
 
-## 2.2	Architecture Design of Simulation
+## 2.2 Architecture Design of Simulation
 
 ### 2.2.1 Upload Video
 Summary: This system is used by end user. End user can upload can any video according to his or her choice by clicking upload video button.
@@ -240,7 +240,7 @@ End user shall list the data set, shall choose on of the data and shall compare 
 <br>![](http://www.imgim.com/2641inciq5565564.png)
 <br>_Figure 7: Test Results_
 
-# 5.REFERENCES
+# 5. REFERENCES
 [1]M. Tolun, R. Choupani, S. Wong "Video Coding and Transcoding: A Review". Retrieved November, 2017 Available: http://www.ce.ewi.tudelft.nl/choupani/
 <br>[2]"MATLAB - MathWorks", Mathworks.com, 2017. [Online]. Available: https://www.mathworks.com/products/matlab.html. [Accessed: 24- Dec- 2017].
 <br>[3]"MATLAB Coder", Mathworks.com, 2017. [Online]. Available: https://www.mathworks.com/products/matlab-coder.html. [Accessed: 24- Dec- 2017].
