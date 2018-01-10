@@ -12,7 +12,7 @@ Information about Content Based Video Segmentation can be found in this Wiki pag
 * Software Requirement Specification Document
 * [Website](https://contentbasedvideosegmentation.wordpress.com/)
 * Software Design Document
-* Project Report
+* [Project Report](https://github.com/CankayaUniversity/ceng-407-408-project-video-coding-and-segmentation/blob/master/Content%20Based%20Video%20Segmentation%20Project%20Report.pdf)
 
 **Advisor**
 <br>Erdoğan Doğdu, Prof. Dr.
