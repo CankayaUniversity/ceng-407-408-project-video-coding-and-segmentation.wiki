@@ -43,7 +43,7 @@ This document contains a complete description of the design of Content Based Vid
 MATLAB is a high-performance language for technical computing. MATLAB stands for matrix laboratory. It integrates computation, visualization, and programming in an easy-to-use environment where problems and solutions are expressed in familiar mathematical notation [2]. MATLAB can be used to develop algorithms, modeling, prototyping, scientific and engineering graphics, application development, graphical user interface building, data analysis, visualization and computation. MATLAB provides integration of other programming languages. MATLAB can be called with C/C++, Java, Fortran and Phyton languages.
 Coding part of the project is will be written with C language. C has ready access to the hardware when needed, the compiler is portable, the library is standard and applications can be optimized by hand-coding procedures. The reasons why we have chosen C as our programming language are all the members of the group have knowledge of C programming language and C is one of the programming languages which can be used in MATLAB. C/C++ code can be converted into MATLAB algorithms by using MATLAB Coder [3]. 
 
-End user shall navigate through graphical user interface. End user shall upload a video, choose time interval and the video will be content based segmented during the time interval which end user specified.   Motion estimation and motion compensation will be performed. Cut scene detection will be performed. If the difference between consecutive frames are more than the rest of the frames, shots will be segmented.  The user shall test result with other segmentation methods and shall list data to check accuracy of the results. Temporal video segmentation will be performed based on DCT coefficients, based on DC terms, based on DC terms and MB coding mode, based on DCT coefficients, MB Coding Mode and MVs, based on MB coding mode and MVs, MB coding mode and bit rate information H.264 will be used as the video  codec. H.264 is preferred because H.264 brought flexibility to the application, efficiency to coding and robustness to changes [4].
+End user shall navigate through graphical user interface. End user shall upload a video, choose time interval and the video will be content based segmented during the time interval which end user specified.   Motion estimation and motion compensation will be performed. Cut scene detection will be performed. If the difference between consecutive frames are more than the rest of the frames, shots will be segmented.  The user shall test result with other segmentation methods and shall list data to check accuracy of the results. Temporal video segmentation will be performed based on DCT coefficients, based on DC terms, based on DC terms and MB coding mode, based on DCT coefficients, MB Coding Mode and MVs, based on MB coding mode and MVs, MB coding mode and bit rate information MPEG-2 will be used as the video  codec. MPEG-2 is preferred because MPEG-2 brought flexibility to the application, efficiency to coding and robustness to changes [4].
 
 ## 1.3 Glossary
 
@@ -54,7 +54,7 @@ End User	Person who receives the segmented the video.
 DCT	Discrete Cosine Transform
 MB	Macro Block
 MV	Motion Vector
-H.264	Video Coding Standard
+MPEG	Video Coding Standard
  <table>
 <tr>
 <th>Term</th>
@@ -85,7 +85,7 @@ H.264	Video Coding Standard
 <td>Motion Vector</td>
 </tr>
 <tr>
-<td>H.264</td>
+<td>MPEG-2</td>
 <td>Video Coding Standard</td>
 </tr>
 </table>
