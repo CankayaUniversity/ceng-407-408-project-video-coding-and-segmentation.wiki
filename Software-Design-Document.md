@@ -47,15 +47,7 @@ End user shall navigate through graphical user interface. End user shall upload 
 
 ## 1.3 Glossary
 
-Term	Definition
-Block Diagram	The type of schema which the components in the system are displayed in blocks.
-SDD	Software Design Document.
-End User	Person who receives the segmented the video.
-DCT	Discrete Cosine Transform
-MB	Macro Block
-MV	Motion Vector
-MPEG	Video Coding Standard
- <table>
+<table>
 <tr>
 <th>Term</th>
 <th>Definition</th>
@@ -85,7 +77,7 @@ MPEG	Video Coding Standard
 <td>Motion Vector</td>
 </tr>
 <tr>
-<td>MPEG-2</td>
+<td>MPEG</td>
 <td>Video Coding Standard</td>
 </tr>
 </table>
