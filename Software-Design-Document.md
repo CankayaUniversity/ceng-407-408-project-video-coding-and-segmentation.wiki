@@ -7,7 +7,7 @@
 <br><a href="#15-motivation">1.5 Motivation	
 <br><a href="#2-architecture-design">2. ARCHITECTURE DESIGN
 <br><a href="#21-content-based-video-segmentation-design-approach">2.1 Content Based Video Segmentation Design Approach	
-<br><a href="#22-architecture-design-of-simulation">2.2 Architecture Design of Simulation	
+<br><a href="#22-architecture-design">2.2 Architecture Design
 <br><a href="#23-activity-diagram">2.3 Activity Diagram	
 <br><a href="#3-use-case-realizations">3. USE CASE REALIZATIONS	
 <br><a href="#31-brief-description-of-figure-2">3.1 Brief Description of Figure 2	
@@ -98,7 +98,7 @@ We are a group of senior students in computer engineering department who are int
 ## 2.1 Content Based Video Segmentation Design Approach
 For developing the project, we have planned to use Scrum which is an agile software development methodology. Agile development methodology minimizes the risk by developing software in short time boxes called iterations. The scope of the next release can be quickly determined in agile development methodology. Scrum is time boxed and each time box, which is called a sprint, has a fixed length and the length of every sprint should be equal to each other. Sprints can last one to two weeks. At the end of each sprint, stakeholders and team members meet to plan next steps. Scrum teams should try to become a feature team, able to produce a workable product to deliver to customer after each sprint [5]. Scrum allows more transparency because project is visible. The accountability of the team is increased. It is easy to accommodate changes and cost savings are increased. In Scrum development methodology, there are specific roles such as product owner, scrum master and a scrum team. Product owner focuses on requirements and prioritize all the work. Scrum master helps the team to make their possible work. Scrum master doesn’t have authority over the team but can organize meetings. Scrum team consists of developers who complete the set of work together. Scrum team has daily stand up meetings to share work intel which takes about 10 to 15 minutes. By taking into consideration of these facts, Scrum is the most suitable methodology for the project.
 
-## 2.2 Architecture Design of Simulation
+## 2.2 Architecture Design
 
 ### 2.2.1 Upload Video
 Summary: This system is used by end user. End user can upload can any video according to his or her choice by clicking upload video button.
