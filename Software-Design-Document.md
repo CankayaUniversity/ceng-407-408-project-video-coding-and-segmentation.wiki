@@ -15,7 +15,6 @@
 <br><a href="#312-choose-time-interval">3.1.2 Choose Time Interval	
 <br><a href="#313-segment-video">3.1.3 Segment Video
 <br><a href="#314-test-results">3.1.4 Test Results
-<br><a href="#315-list-data-set">3.1.5 List Data Set	
 <br><a href="#4-user-interface-design">4. USER INTERFACE DESIGN	
 <br><a href="#5-references">5. REFERENCES	
 
@@ -181,7 +180,7 @@ Priority: Medium.
  
 ## 2.3 Activity Diagram
 
-![](http://www.imgim.com/2922incig1701165.jpg)
+![flowchart](https://user-images.githubusercontent.com/20100324/40232051-fb5d8a50-5aa5-11e8-881c-48240953f055.jpg)
 <br>_Figure 1: Activity Diagram of Content Based Video Segmentation_
 <br>Figure 1 shows how the Content Based Video Segmentation works as an activity diagram. The end user uploads the video which he/she wants to segment. End user decides the time interval which he/she wants the video to be content based segmented. Motion compensation and motion estimation are performed. Scene cut detection is performed. Temporal segmentation is performed. If the user wants to test the result with other segmentation methods, the results from other segmentation methods will be shown to user. If the user wants to use the data list to check accuracy, the results of data list will be shown to user.
  
@@ -189,7 +188,7 @@ Priority: Medium.
 
 Content Based Video Segmentation Project
 
-![](http://www.imgim.com/5104incil5507345.jpg)
+![functional](https://user-images.githubusercontent.com/20100324/40232186-7c3c51d8-5aa6-11e8-949e-6c2fcac230ec.jpg)
 <br>_Figure 2: Functional Decomposition Diagram of Content Based Video Segmentation_
 ## 3.1 Brief Description of Figure 2
 
@@ -215,20 +214,21 @@ where, intra, forward and backward are the number of MBs in the current frame. I
 
 ### 3.1.4 Test Results
 
-End user shall test the result of the algorithms by comparing the results to temporal video segmentation based on DCT coefficients, based on DC terms, based on DC terms and MB coding mode, based on DCT coefficients, MB Coding Mode and MVs, based on MB coding mode and MVs, MB coding mode and bit rate information. End user shall determine the best algorithm by testing results.
+There can occur some differences between the results of segmentations. There can occur some errors because of the shifts in frames. End user shall test the results of the manually segmented video and automatically segmented videos.
 
-### 3.1.5 List Data Set
-
-End user shall list the data set, shall choose on of the data and shall compare with the other methods to compare and shall check the accuracy of the result.
 
 
 # 4 USER INTERFACE DESIGN
-![](http://www.imgim.com/6905incig4810601.png)
+
+![upload](https://user-images.githubusercontent.com/20100324/40232437-686f18c4-5aa7-11e8-8310-89abc1fb4367.jpg)
 <br>_Figure 4: Uploading a video_
-<br>![](http://www.imgim.com/2385incix7928816.png)
+
+![main](https://user-images.githubusercontent.com/20100324/40231365-9666814e-5aa3-11e8-8cf4-e646ee74764a.jpg)
 <br>_Figure 5: Choosing time interval_
-<br>![](http://www.imgim.com/4115inciu3488346.png)
+
+![shots](https://user-images.githubusercontent.com/20100324/40232226-a75bb8fe-5aa6-11e8-9927-bf1296a2900f.jpg)
 <br>_Figure 6: Segmented shots_
+
 <br>![](http://www.imgim.com/2641inciq5565564.png)
 <br>_Figure 7: Test Results_
 
