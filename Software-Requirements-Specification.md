@@ -21,7 +21,6 @@
 <br> <a href="#322-upload-video-use-case">3.2.2. Upload Video Use Case </a>
 <br> <a href="#323-choose-time-interval-use-case">3.2.3 Choose Time Interval Use Case </a>
 <br> <a href="#324-test-results-use-case">3.2.4 Test Results Use Case </a>
-<br> <a href="#325-list-data-set-use-case">3.2.5 List Data Set Use Case </a>
 <br>  <a href="#33-non-functional-requirements">3.3. Non-Functional Requirements</a>
 <br>   <a href="#331-time"> 3.3.1. Time</a>
 <br> <a href="#332-image-quality">3.3.2. Image Quality</a>
@@ -38,7 +37,6 @@
 <br>Figure 6: Upload Video Use Case
 <br>Figure 7: Choose Time Interval Use Case
 <br>Figure 8: Test Results Use Case
-<br>Figure 9: List Data Set Use Case 
 
 
 # 1. Introduction
@@ -100,18 +98,17 @@ End user is the main actor. End user decides which video to be segmented, choose
 ### 3.1.1. User interfaces
 The user interface will work on Windows.
 
- ![Figure 1: Uploading a Video](http://www.imgim.com/9734inciv9490396.png)
-<br>_Figure 1: Uploading a Video_
+![upload](https://user-images.githubusercontent.com/20100324/40232437-686f18c4-5aa7-11e8-8310-89abc1fb4367.jpg)
+<br>_Figure 4: Uploading a video_
 
-![Figure 2: Choosing time interval](http://www.imgim.com/6077incir9755815.png) 
-<br>_Figure 2: Choosing time interval_
+![main](https://user-images.githubusercontent.com/20100324/40231365-9666814e-5aa3-11e8-8cf4-e646ee74764a.jpg)
+<br>_Figure 5: Choosing time interval_
 
-![Figure 3: Segmented shots](http://www.imgim.com/9787incis1850182.png)
-<br>_Figure 3: Segmented shots_
+![shots](https://user-images.githubusercontent.com/20100324/40232226-a75bb8fe-5aa6-11e8-9927-bf1296a2900f.jpg)
+<br>_Figure 6: Segmented shots_
 
- ![Figure 4: Test results](http://www.imgim.com/5914inciy5943840.png)
-
-<br>_Figure 4: Test results_
+<br>![](http://www.imgim.com/2641inciq5565564.png)
+<br>_Figure 7: Test Results_
 
 ### 3.1.2. Hardware interfaces
 Content Based Video Segmentation will run on desktop and all operating systems.
@@ -126,7 +123,7 @@ There are no external communications interface requirements.
 
 ### 3.2.1. Content Based Video Segmentation Use Case
 
- ![Figure 5. Content Based Video Segmentation Use Case](http://www.imgim.com/8366incil9990258.jpg)
+![usecase](https://user-images.githubusercontent.com/20100324/40232895-6c311906-5aa9-11e8-87ad-c042f334037e.png)
 <br>_Figure 5. Content Based Video Segmentation Use Case_
 <br>In Figure 5 it is shown that end user can upload a video, choose shot length, segment video, test results, and list data sets. 
 
@@ -167,19 +164,6 @@ In Upload Video Use Case diagram (Figure 6) explains one of the basic operations
 
 <br><b>Initial Step by Step Description: </b>
 <br>1. End user shall test the result of the algorithms by comparing the results to temporal video segmentation based on DCT coefficients, based on DC terms, based on DC terms and MB coding mode, based on DCT coefficients, MB Coding Mode and MVs, based on MB coding mode and MVs, MB coding mode and bit rate information. End user shall determine the best algorithm by testing results.
-
-### 3.2.5 List Data Set Use Case
-<br><b>Use Case:</b>
-<br>•	List Data
-
-<b>Diagram:</b>
- <br>![Figure 9: List Data Set Use Case](http://www.imgim.com/uc5.png)
-<br>Figure 9: List Data Set Use Case<br>
-<br><b>Brief Description:</b>
-<br>In List Data Set Use Case diagram (Figure 9) explains one of the basic operations end user can do. End user can list data set and choose on of them and use it in different methods to compare.<br>
-<br><b>Initial Step by Step Description: </b>
-<br>1.End user shall list the data set, shall choose on of the data and shall compare with the other methods to compare and shall check the accuracy of the result.
-
 
 ## 3.3 Non-Functional Requirements
 ### 3.3.1 Time
