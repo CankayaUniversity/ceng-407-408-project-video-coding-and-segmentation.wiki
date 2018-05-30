@@ -16,7 +16,7 @@ Information about Content Based Video Segmentation can be found in this Wiki pag
 * [Project Presentation](https://github.com/CankayaUniversity/ceng-407-408-project-video-coding-and-segmentation/blob/master/Content-Based-Video-Segmentation-Presentation.pdf)
 * [Project Work Plan](https://docs.google.com/spreadsheets/d/1cOXD1LY3g1Vdt715CGag1YhdQJ-ICYLpOjL8kCszt3o/edit)
 * Test Plan, Test Design Specifications and Test Cases
-* [Demo Video](https://www.youtube.com/watch?v=qTDTKHOFWvI&t=1s)
+* [Demo Video](https://youtu.be/MNU74ayHvFo)
 
 **Advisor**
 <br>Erdoğan Doğdu, Prof. Dr.
